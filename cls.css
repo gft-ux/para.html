@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.full-header {
+    display: flex;
+    float: left;
+}
+
+.header-img{}
+.header-img img {
+    border-radius: 16px;
+    height: 162px;
+    margin: 42px 58px;
+}
+
+.header-right {
+    margin: 45px -23px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.header-right h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.header-right span {
+    color: orangered;
+}
+.header-right h1{
+     margin-bottom: 10px;
+}
+
+.t-sec{}
+.t-sec h3 {
+    float: left;
+    margin-right: 19px;
+    font-size: 21px;
+    background: darkgray;
+    color: #fafafa;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    line-height: 46px;
+    text-align: center;
+}
+.t-sec h5 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+.t-sec p {
+    color: grey;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+
+
+p.header {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: darkgrey;
+}
+.card{}
+.card1 {
+    float: left;
+    margin-right: 20px;
+    height: 64px;
+    border: 1px solid #d6dcdc;
+    padding: 9px 39px;
+    border-radius: 6px;
+}
+.card1 h5 {
+    margin: 10px 0px;
+    font-size: 16px;
+}
+.t-sec a {
+    color: black;
+}
+.t-sec span {
+    color: grey;
+    margin: 3px;
+    font-size: 16px;
+}
+.card2 {
+    height: 64px;
+    border: 1px solid #d6dcdc;
+    padding: 9px 214px;
+    border-radius: 6px;
+    display: inline-block;
+}
+.card2 h5 {
+    margin: 8px -182px;
+    font-size: 16px;
+}
+.card2 p{
+    margin: 8px -182px;
+    color: grey;
+    font-size: 15px;
+}
